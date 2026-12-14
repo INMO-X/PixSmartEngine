@@ -1,0 +1,22 @@
+PODS:
+  - PixSmartEngine (0.1.2)
+
+DEPENDENCIES:
+  - PixSmartEngine (from `https://github.com/INMO-X/PixSmartEngine.git`, tag `0.1.2`)
+
+EXTERNAL SOURCES:
+  PixSmartEngine:
+    :git: https://github.com/INMO-X/PixSmartEngine.git
+    :tag: 0.1.2
+
+CHECKOUT OPTIONS:
+  PixSmartEngine:
+    :git: https://github.com/INMO-X/PixSmartEngine.git
+    :tag: 0.1.2
+
+SPEC CHECKSUMS:
+  PixSmartEngine: be6a712833a22148a0aa9bd770cdda223b0c9016
+
+PODFILE CHECKSUM: 2105a8d6478c7fb4e9fafa3b82b301942c2381a7
+
+COCOAPODS: 1.17.0
