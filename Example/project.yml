@@ -1,0 +1,45 @@
+name: PixSmartEngine
+options:
+  bundleIdPrefix: com.inmo.example
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGNING_ALLOWED: NO
+targets:
+  PixSmartEngine_Example:
+    type: application
+    platform: iOS
+    sources:
+      - PixSmartEngine
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.inmo.example.PixSmartEngine
+        INFOPLIST_FILE: PixSmartEngine/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
+  PixSmartEngine_ExampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - PixSmartEngineTests
+    dependencies:
+      - target: PixSmartEngine_Example
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.inmo.example.PixSmartEngineTests
+        CODE_SIGNING_ALLOWED: NO
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PixSmartEngine_Example.app/PixSmartEngine_Example"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  PixSmartEngine_Example:
+    build:
+      targets:
+        PixSmartEngine_Example: all
+        PixSmartEngine_ExampleTests: [test]
+    test:
+      targets:
+        - PixSmartEngine_ExampleTests

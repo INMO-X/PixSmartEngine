@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06FD128279FDC9BAB08D447A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010E3FF5A6B50E5516159543 /* AppDelegate.swift */; };
+		42897F1C63FA4EE2B81D3C4B /* Pods_PixSmartEngine_ExampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C72E5DFBE6ABC5A05A39A067 /* Pods_PixSmartEngine_ExampleTests.framework */; };
+		812BCDA908A9F4925FD21024 /* ResourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E111036DEFFB0DBB98864E7 /* ResourceTests.swift */; };
+		9F82F305EBCBE0A7F22590CF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B97A49B650F30FDCA3E9DBD3 /* SceneDelegate.swift */; };
+		A777532D12B6E202A69E24D3 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51C07C96B6DE80BE2AD04F0E /* ViewController.swift */; };
+		DBED038946F9C9511E46A95F /* Pods_PixSmartEngine_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F2415414C5C6F0736424A2D0 /* Pods_PixSmartEngine_Example.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		316DF0DA5DD18669BB3F33DD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A13DDAC344841563B20658B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF9385576A1695EFC0B2A379;
+			remoteInfo = PixSmartEngine_Example;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		010E3FF5A6B50E5516159543 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0228C700F54E135581D8E8C2 /* PixSmartEngine_ExampleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PixSmartEngine_ExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		21065A0D65602E342A6DE1DF /* Pods-PixSmartEngine_ExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PixSmartEngine_ExampleTests.release.xcconfig"; path = "Target Support Files/Pods-PixSmartEngine_ExampleTests/Pods-PixSmartEngine_ExampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		3E111036DEFFB0DBB98864E7 /* ResourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceTests.swift; sourceTree = "<group>"; };
+		4361A9ED988A77FBF1D7FA52 /* PixSmartEngine_Example.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PixSmartEngine_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51C07C96B6DE80BE2AD04F0E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		522D86B7EB5F2496A0D1CF12 /* Pods-PixSmartEngine_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PixSmartEngine_Example.release.xcconfig"; path = "Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example.release.xcconfig"; sourceTree = "<group>"; };
+		72532610B45F4E502FF08A9E /* Pods-PixSmartEngine_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PixSmartEngine_Example.debug.xcconfig"; path = "Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		B97A49B650F30FDCA3E9DBD3 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C72E5DFBE6ABC5A05A39A067 /* Pods_PixSmartEngine_ExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PixSmartEngine_ExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8117364D70FA2CC174AEF43 /* Pods-PixSmartEngine_ExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PixSmartEngine_ExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-PixSmartEngine_ExampleTests/Pods-PixSmartEngine_ExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		E02D7CD609812FEAF5F87B40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F2415414C5C6F0736424A2D0 /* Pods_PixSmartEngine_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PixSmartEngine_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		273C85969C89678C138C5A1A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DBED038946F9C9511E46A95F /* Pods_PixSmartEngine_Example.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0BCC55C392B41DD131EED5D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42897F1C63FA4EE2B81D3C4B /* Pods_PixSmartEngine_ExampleTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		27793A11C79E5029C77A8445 = {
+			isa = PBXGroup;
+			children = (
+				A60C46E5BC9EE940D9135F8E /* PixSmartEngine */,
+				FAEFFCC36106DD0442ED6B72 /* PixSmartEngineTests */,
+				B135DEFFBEDBB4ACFC20A8A6 /* Products */,
+				7D1524C7E7D00C786BB55B01 /* Pods */,
+				62DF2D6A6DE72F4C97637F9B /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		62DF2D6A6DE72F4C97637F9B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F2415414C5C6F0736424A2D0 /* Pods_PixSmartEngine_Example.framework */,
+				C72E5DFBE6ABC5A05A39A067 /* Pods_PixSmartEngine_ExampleTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7D1524C7E7D00C786BB55B01 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				72532610B45F4E502FF08A9E /* Pods-PixSmartEngine_Example.debug.xcconfig */,
+				522D86B7EB5F2496A0D1CF12 /* Pods-PixSmartEngine_Example.release.xcconfig */,
+				C8117364D70FA2CC174AEF43 /* Pods-PixSmartEngine_ExampleTests.debug.xcconfig */,
+				21065A0D65602E342A6DE1DF /* Pods-PixSmartEngine_ExampleTests.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A60C46E5BC9EE940D9135F8E /* PixSmartEngine */ = {
+			isa = PBXGroup;
+			children = (
+				010E3FF5A6B50E5516159543 /* AppDelegate.swift */,
+				E02D7CD609812FEAF5F87B40 /* Info.plist */,
+				B97A49B650F30FDCA3E9DBD3 /* SceneDelegate.swift */,
+				51C07C96B6DE80BE2AD04F0E /* ViewController.swift */,
+			);
+			path = PixSmartEngine;
+			sourceTree = "<group>";
+		};
+		B135DEFFBEDBB4ACFC20A8A6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4361A9ED988A77FBF1D7FA52 /* PixSmartEngine_Example.app */,
+				0228C700F54E135581D8E8C2 /* PixSmartEngine_ExampleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FAEFFCC36106DD0442ED6B72 /* PixSmartEngineTests */ = {
+			isa = PBXGroup;
+			children = (
+				3E111036DEFFB0DBB98864E7 /* ResourceTests.swift */,
+			);
+			path = PixSmartEngineTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BF9385576A1695EFC0B2A379 /* PixSmartEngine_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12C4801EC44E7D8D4643DDB9 /* Build configuration list for PBXNativeTarget "PixSmartEngine_Example" */;
+			buildPhases = (
+				2E6F0607E1B82A160CF4C7E8 /* [CP] Check Pods Manifest.lock */,
+				5F77B7D1CB3A4EEC7C88CCB4 /* Sources */,
+				273C85969C89678C138C5A1A /* Frameworks */,
+				A82E0D94CE7FEB0E3D7F54AC /* [CP] Embed Pods Frameworks */,
+				05BE93696B49C267293BB1C8 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PixSmartEngine_Example;
+			productName = PixSmartEngine_Example;
+			productReference = 4361A9ED988A77FBF1D7FA52 /* PixSmartEngine_Example.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E11C9013AE5A94C66B793C0B /* PixSmartEngine_ExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B904B205B66AE562E390FF11 /* Build configuration list for PBXNativeTarget "PixSmartEngine_ExampleTests" */;
+			buildPhases = (
+				F37A2A449DE9F4D848AE7B8A /* [CP] Check Pods Manifest.lock */,
+				EA963624B2F0880BC1FBD645 /* Sources */,
+				D0BCC55C392B41DD131EED5D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				952E7DD5AA143321DDF47AC3 /* PBXTargetDependency */,
+			);
+			name = PixSmartEngine_ExampleTests;
+			productName = PixSmartEngine_ExampleTests;
+			productReference = 0228C700F54E135581D8E8C2 /* PixSmartEngine_ExampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5A13DDAC344841563B20658B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = AC6F3F49BF3E7ED42F6FE63A /* Build configuration list for PBXProject "PixSmartEngine" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 27793A11C79E5029C77A8445;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B135DEFFBEDBB4ACFC20A8A6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF9385576A1695EFC0B2A379 /* PixSmartEngine_Example */,
+				E11C9013AE5A94C66B793C0B /* PixSmartEngine_ExampleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		05BE93696B49C267293BB1C8 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2E6F0607E1B82A160CF4C7E8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PixSmartEngine_Example-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A82E0D94CE7FEB0E3D7F54AC /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PixSmartEngine_Example/Pods-PixSmartEngine_Example-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F37A2A449DE9F4D848AE7B8A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PixSmartEngine_ExampleTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5F77B7D1CB3A4EEC7C88CCB4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06FD128279FDC9BAB08D447A /* AppDelegate.swift in Sources */,
+				9F82F305EBCBE0A7F22590CF /* SceneDelegate.swift in Sources */,
+				A777532D12B6E202A69E24D3 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA963624B2F0880BC1FBD645 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				812BCDA908A9F4925FD21024 /* ResourceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		952E7DD5AA143321DDF47AC3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BF9385576A1695EFC0B2A379 /* PixSmartEngine_Example */;
+			targetProxy = 316DF0DA5DD18669BB3F33DD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05941BB3F93D723D96ACCCCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 21065A0D65602E342A6DE1DF /* Pods-PixSmartEngine_ExampleTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.inmo.example.PixSmartEngineTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PixSmartEngine_Example.app/PixSmartEngine_Example";
+			};
+			name = Release;
+		};
+		093C09CDBCAFFDE15058F0D0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1D04C133A84EBD519A7F70EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		631BC1273432F3166E5EB7E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 72532610B45F4E502FF08A9E /* Pods-PixSmartEngine_Example.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PixSmartEngine/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.inmo.example.PixSmartEngine;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7BABA66B0143705DB9D0AD7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C8117364D70FA2CC174AEF43 /* Pods-PixSmartEngine_ExampleTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.inmo.example.PixSmartEngineTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PixSmartEngine_Example.app/PixSmartEngine_Example";
+			};
+			name = Debug;
+		};
+		A2B2BD06A8FAD921DF5CCBA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 522D86B7EB5F2496A0D1CF12 /* Pods-PixSmartEngine_Example.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PixSmartEngine/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.inmo.example.PixSmartEngine;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12C4801EC44E7D8D4643DDB9 /* Build configuration list for PBXNativeTarget "PixSmartEngine_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				631BC1273432F3166E5EB7E9 /* Debug */,
+				A2B2BD06A8FAD921DF5CCBA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AC6F3F49BF3E7ED42F6FE63A /* Build configuration list for PBXProject "PixSmartEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D04C133A84EBD519A7F70EF /* Debug */,
+				093C09CDBCAFFDE15058F0D0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B904B205B66AE562E390FF11 /* Build configuration list for PBXNativeTarget "PixSmartEngine_ExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BABA66B0143705DB9D0AD7C /* Debug */,
+				05941BB3F93D723D96ACCCCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5A13DDAC344841563B20658B /* Project object */;
+}

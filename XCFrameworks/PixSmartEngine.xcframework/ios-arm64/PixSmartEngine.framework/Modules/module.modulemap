@@ -1,0 +1,6 @@
+framework module PixSmartEngine {
+  umbrella header "PixSmartEngine.h"
+  export *
+
+  module * { export * }
+}
