@@ -3,7 +3,7 @@ use_frameworks! :linkage => :static
 
 target 'PixSmartEngine_Example' do
   # pod 'PixSmartEngine', :path => '../'
-  pod 'PixSmartEngine', :git => 'https://github.com/INMO-X/PixSmartEngine.git', :tag => '0.1.2'
+  pod 'PixSmartEngine', :git => 'https://github.com/INMO-X/PixSmartEngine.git', :tag => '0.1.5'
 
   target 'PixSmartEngine_ExampleTests' do
     inherit! :search_paths

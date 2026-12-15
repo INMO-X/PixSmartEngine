@@ -15,7 +15,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'PixSmartEngine', :git => 'https://github.com/INMO-X/PixSmartEngine.git', :tag => '0.1.2'
+  pod 'PixSmartEngine', :git => 'https://github.com/INMO-X/PixSmartEngine.git', :tag => '0.1.5'
 end
 ```
 
@@ -32,4 +32,4 @@ NSArray *missing = [PixSmartLicenseAuth missingResourceFileNames];
 
 在手机还能上网时做预鉴权，成功后同一序列号可以离线。时机见 [docs/AUTH.md](docs/AUTH.md)。接入见 [docs/USAGE.md](docs/USAGE.md)，隐私见 [docs/PRIVACY.md](docs/PRIVACY.md)。
 
-厂商库没有模拟器切片，防抖、地平线和夜景需要真机。[Example/](Example/) 用 tag `0.1.2`。
+厂商库没有模拟器切片，防抖、地平线和夜景需要真机。[Example/](Example/) 用 tag `0.1.5`。

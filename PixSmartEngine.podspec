@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'PixSmartEngine'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'PixSmart stabilization, horizon and night wrapper (static XCFramework)'
   s.description      = <<-DESC
   PixSmart 视频防抖、图片地平线与超级夜景的静态包装。厂商动态库单独随包分发，
